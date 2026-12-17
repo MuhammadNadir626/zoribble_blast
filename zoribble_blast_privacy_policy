@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | ZORIBBLE BLAST</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 25px 16px;
+      background: #101426;
+      color: #e8eaf2;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 35px;
+      background: #1a2035;
+      border: 1px solid #303952;
+      border-radius: 16px;
+    }
+
+    h1 {
+      color: #ff7900;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #aeb6ca;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      color: #ffca55;
+      margin-top: 28px;
+      font-size: 20px;
+    }
+
+    p, li {
+      color: #d1d6e4;
+    }
+
+    a {
+      color: #ff9b35;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      color: #929bb1;
+      border-top: 1px solid #303952;
+      margin-top: 35px;
+      padding-top: 20px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 22px;
+        margin: 10px auto;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>ZORIBBLE BLAST</h1>
+    <div class="subtitle">Privacy Policy</div>
+
+    <p><strong>Effective Date:</strong> December 17, 2026</p>
+
+    <p>
+      Welcome to ZORIBBLE BLAST. Your privacy is important to us.
+      This Privacy Policy explains how information is handled when
+      you use the ZORIBBLE BLAST mobile game.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+
+    <p>
+      ZORIBBLE BLAST is designed to work offline. We do not require
+      users to create an account or provide personal information
+      such as their name, phone number, or email address to play
+      the game.
+    </p>
+
+    <h2>2. Data Stored on Your Device</h2>
+
+    <p>
+      The game may store gameplay information locally on your device,
+      including:
+    </p>
+
+    <ul>
+      <li>Best score</li>
+      <li>Game progress and unlocked levels</li>
+      <li>Completed levels and earned stars</li>
+      <li>Game history and scores</li>
+    </ul>
+
+    <p>
+      This information is stored locally on your device and is used
+      to maintain your game progress. It is not transmitted to our
+      servers by the game.
+    </p>
+
+    <h2>3. Internet and Third-Party Services</h2>
+
+    <p>
+      ZORIBBLE BLAST does not currently use advertising services,
+      analytics services, or third-party account login services.
+      The game does not send gameplay information to an external
+      server.
+    </p>
+
+    <h2>4. Children's Privacy</h2>
+
+    <p>
+      ZORIBBLE BLAST does not knowingly collect personal information
+      from children. If you believe that personal information has
+      been provided to us, please contact us so that we can address
+      your concern.
+    </p>
+
+    <h2>5. Data Security</h2>
+
+    <p>
+      Gameplay data is stored locally on your device. You can remove
+      this data by clearing the game's data or uninstalling the game.
+      Please note that uninstalling the game may permanently remove
+      locally stored progress.
+    </p>
+
+    <h2>6. Changes to This Privacy Policy</h2>
+
+    <p>
+      We may update this Privacy Policy when the game or its
+      features change. Any updated version will be published on
+      this page with a revised effective date.
+    </p>
+
+    <h2>7. Contact Us</h2>
+
+    <p>
+      If you have questions about this Privacy Policy, you can
+      contact us at:
+    </p>
+
+    <p>
+      <strong>Email:</strong>
+      <a href="mailto:YOUR_EMAIL_ADDRESS">
+        YOUR_EMAIL_ADDRESS
+      </a>
+    </p>
+
+    <div class="footer">
+      © 2026 ZORIBBLE BLAST. All rights reserved.
+    </div>
+
+  </div>
+</body>
+</html>
